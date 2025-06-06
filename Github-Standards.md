@@ -1,4 +1,4 @@
-# Github Commit Standards
+# Github Commit Standards (test)
 ## Commit Naming Conventions
 We will be using the Semantic Commit Message naming convention. This standard involves writing commit messages in the following format:
 ```
